@@ -34,6 +34,8 @@ Google uses this information to deliver, measure, and personalize ads, to preven
 
 Rewarded video ads are optional. You choose whether to watch one to receive the reward shown before the ad.
 
+**Sharing.** If you tap *Share*, the App creates an image of your score on your device and opens Android's standard share sheet. You choose the app and the recipient; the App does not send the image or any other data anywhere by itself, and we do not receive it.
+
 ## 3. Your choices
 
 - **Advertising ID.** You can reset your Advertising ID, or delete it or opt out of ad personalization, in your Android settings (usually *Settings > Privacy > Ads*). Ads will still appear, but they will be less relevant to you.
