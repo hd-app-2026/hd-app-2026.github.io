@@ -17,7 +17,7 @@ This Privacy Policy explains what information the App uses, who receives it, and
 
 None. We do not collect your name, email address, location, contacts, photos, or any other personal information.
 
-The App saves your progress (statues revealed, stars, coins, your gallery, unlocked gallery items, settings, tutorial status, and an unfinished level) **only on your device**. This data is never sent to us. It is removed when you uninstall the App or clear its storage in your Android settings.
+The App saves your progress (statues revealed, stars, coins, your gallery, settings, tutorial status, and an unfinished level) **only on your device**. This data is never sent to us. It is removed when you uninstall the App or clear its storage in your Android settings.
 
 ## 2. Advertising and information collected by third parties
 
