@@ -8,7 +8,7 @@ permalink: /spray-orbit/privacy-policy
 
 **Spray Orbit: Statue Paint** (the "App")
 Developer: H&D Apps ("we", "us")
-Effective date: December 7, 2026
+Effective date: December 9, 2026
 Contact: maithihue2@gmail.com
 
 This Privacy Policy explains what information the App uses, who receives it, and the choices you have. Spray Orbit is a single-player puzzle game. We do not run any servers for it, and we do not ask you to create an account.
@@ -17,7 +17,7 @@ This Privacy Policy explains what information the App uses, who receives it, and
 
 None. We do not collect your name, email address, location, contacts, photos, or any other personal information.
 
-The App saves your progress (levels completed, your statue collection, settings, tutorial status, and an unfinished level) **only on your device**. This data is never sent to us. It is removed when you uninstall the App or clear its storage in your Android settings.
+The App saves your progress (levels completed, your statue collection, coins and the Studio items you have unlocked, settings, tutorial status, and an unfinished level) **only on your device**. This data is never sent to us. It is removed when you uninstall the App or clear its storage in your Android settings.
 
 ## 2. Advertising and information collected by third parties
 

@@ -8,7 +8,7 @@ permalink: /stonebloom/privacy-policy
 
 **Stonebloom: Statue Puzzle** (the "App")
 Developer: H&D Apps ("we", "us")
-Effective date: December 7, 2026
+Effective date: December 9, 2026
 Contact: maithihue2@gmail.com
 
 This Privacy Policy explains what information the App uses, who receives it, and the choices you have. Stonebloom is a single-player puzzle game. We do not run any servers for it, and we do not ask you to create an account.
@@ -17,7 +17,7 @@ This Privacy Policy explains what information the App uses, who receives it, and
 
 None. We do not collect your name, email address, location, contacts, photos, or any other personal information.
 
-The App saves your progress (statues revealed, stars, coins, your gallery, settings, tutorial status, and an unfinished level) **only on your device**. This data is never sent to us. It is removed when you uninstall the App or clear its storage in your Android settings.
+The App saves your progress (statues revealed, stars, coins, your gallery and the pedestals and lights you have unlocked, settings, tutorial status, and an unfinished level) **only on your device**. This data is never sent to us. It is removed when you uninstall the App or clear its storage in your Android settings.
 
 ## 2. Advertising and information collected by third parties
 
@@ -34,7 +34,7 @@ Google uses this information to deliver, measure, and personalize ads, to preven
 
 Rewarded video ads are optional. You choose whether to watch one to receive the reward shown before the ad.
 
-**Sharing.** If you tap *Share*, the App creates an image of the statue you just revealed on your device and opens Android's standard share sheet. You choose the app and the recipient; the App does not send the image or any other data anywhere by itself, and we do not receive it.
+**Sharing.** If you tap *Share*, the App creates an image of a statue you have revealed on your device and opens Android's standard share sheet. You choose the app and the recipient; the App does not send the image or any other data anywhere by itself, and we do not receive it.
 
 ## 3. Your choices
 
