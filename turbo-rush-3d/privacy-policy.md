@@ -50,6 +50,7 @@ Where ads are personalized or identifiers are stored on your device, we rely on 
 
 - **Internet and network state:** to load ads. The game itself can be played without an internet connection.
 - **Vibration:** short feedback during races.
+- **Other permissions added by the Google Mobile Ads SDK** (ad services, wake lock, foreground service): used only to deliver and measure ads and keep the SDK stable.
 
 ## 6. Data retention and deletion
 
