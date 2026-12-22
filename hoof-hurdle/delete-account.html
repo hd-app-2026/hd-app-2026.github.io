@@ -1,0 +1,91 @@
+---
+layout: default
+title: Delete your account - Hoof & Hurdle
+permalink: /hoof-hurdle/delete-account
+---
+
+<h1>Delete your Hoof &amp; Hurdle account</h1>
+
+<p>This page is for players of <strong>Hoof &amp; Hurdle: Horse Racing</strong> by <strong>H&amp;D Apps</strong>. You can ask us to delete your account and its data even if you have removed the game.</p>
+
+<h2>If you still have the game</h2>
+
+<ol>
+<li>Open <strong>Hoof &amp; Hurdle</strong>.</li>
+<li>Tap <strong>Settings</strong>.</li>
+<li>Tap <strong>Delete account</strong> and confirm.</li>
+</ol>
+
+<h2>If you removed the game: use your username and PIN</h2>
+
+<p>Enter the username shown in the game and the 6-digit PIN you set. This permanently deletes the account. If you never set a PIN, use the email option below.</p>
+
+<form id="delete-form" method="post" autocomplete="off">
+  <p><label for="del-name">Username</label><br>
+  <input id="del-name" type="text" maxlength="32" required autocapitalize="off" autocorrect="off" spellcheck="false"></p>
+  <p><label for="del-pin">6-digit PIN</label><br>
+  <input id="del-pin" type="password" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" required></p>
+  <p><label><input id="del-sure" type="checkbox" required> I understand that this cannot be undone.</label></p>
+  <p><button id="del-button" type="submit" disabled>Delete my account</button></p>
+  <p id="del-status" role="status" aria-live="polite"></p>
+</form>
+<noscript><p>This form needs JavaScript. You can also use the email option below.</p></noscript>
+
+<script>
+(function () {
+  var API = 'https://hoof-hurdle-events.hdapps.workers.dev/v1/delete-account';
+  var form = document.getElementById('delete-form');
+  var button = document.getElementById('del-button');
+  var status = document.getElementById('del-status');
+  var failed = 'Something went wrong. Please try again later, or use the email option below.';
+
+  function message(ok, data) {
+    if (ok && data.deleted) return 'Your account and its data have been deleted.';
+    if (data.error === 'recover_failed') return 'The username or PIN is not correct.';
+    if (data.error === 'too_many') {
+      var minutes = Math.max(1, Math.ceil((data.retry_at - data.server_time) / 60000));
+      return 'Too many attempts. Please try again in ' + minutes + ' minutes.';
+    }
+    if (data.error === 'bad_request') return 'Check the username and the 6-digit PIN.';
+    return failed;
+  }
+
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    button.disabled = true;
+    status.textContent = 'Deleting...';
+    fetch(API, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({
+        name: document.getElementById('del-name').value.trim(),
+        pin: document.getElementById('del-pin').value
+      })
+    }).then(function (response) {
+      return response.json().then(function (data) {
+        status.textContent = message(response.ok, data);
+        if (response.ok) form.reset();
+      });
+    }).catch(function () {
+      status.textContent = failed;
+    }).then(function () {
+      button.disabled = false;
+    });
+  });
+  button.disabled = false;
+})();
+</script>
+
+<h2>By email</h2>
+
+<p>Email <a href="mailto:maithihue2@gmail.com">maithihue2@gmail.com</a> with the subject "Delete Hoof &amp; Hurdle account", your <strong>username</strong> and, if you have it, your <strong>Player ID</strong>. <strong>Never send us your PIN.</strong> Without the Player ID we may ask for further details to confirm the account is yours. We reply within 30 days.</p>
+
+<h2>What is deleted</h2>
+
+<p>Your profile, username, PIN fingerprint, saved game progress (XP, coins, horse gear and colors, horseshoe expiry date and total distance ridden), run records, leaderboard entries, results, medals, name reports linked to you and any unclaimed rewards on our server. This cannot be undone. Game data on your device stays until you clear the game's storage or uninstall it.</p>
+
+<h2>What may remain for a while</h2>
+
+<p>Our hosting provider's database recovery history may keep deleted data for up to 30 days. A record used to block PIN guessing (a keyed hash of your IP address combined with the date, not the address itself) is kept for about 2 days. Emails you send us are kept only as long as needed to handle your request. Data processed by Google for ads follows Google's policies.</p>
+
+<p>An account that is inactive for 12 months is deleted automatically. See our <a href="/hoof-hurdle/privacy-policy">Privacy Policy</a>.</p>
