@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delete your Mage Five: Element Magic account</title>
+<style>
+body{font-family:system-ui,sans-serif;line-height:1.6;max-width:720px;margin:0 auto;padding:24px;color:#222}
+h1{font-size:1.5rem}h2{font-size:1.15rem;margin-top:1.6em}
+select,input[type=text],input[type=password]{font-size:1rem;padding:10px;width:100%;max-width:320px;box-sizing:border-box}
+input[type=checkbox]{margin-right:6px}
+button{font-size:1rem;padding:14px 20px;border:0;border-radius:8px;background:#8b1e2d;color:#fff}
+button:disabled{opacity:.5}
+.note{background:#f1eff8;border-radius:8px;padding:12px 16px}
+#del-status{font-weight:600}
+</style>
+</head>
+<body>
+<h1>Delete your Mage Five: Element Magic account</h1>
+<p>Mage Five: Element Magic is published by H&amp;D Apps. You can delete your game account and its data at any time, even if you have removed the game.</p>
+
+<p class="note"><strong>Still have the game?</strong> It has a delete button: with an internet connection, open <strong>Settings</strong>, tap <strong>Delete account</strong> and confirm.</p>
+
+<h2>Delete here with your nickname, number and PIN</h2>
+<p>Enter your nickname and number as the game shows them, then your 6-digit PIN. This permanently deletes the account. If you never set a PIN or forgot it, use the email option below.</p>
+
+<form id="delete-form" method="post" autocomplete="off">
+  <p><label for="del-name">Nickname</label><br>
+  <input id="del-name" type="text" maxlength="24" required autocapitalize="off" autocorrect="off" spellcheck="false"></p>
+  <p><label for="del-n">Number after your nickname</label><br>
+  <input id="del-n" type="text" inputmode="numeric" pattern="[0-9]{1,5}" maxlength="5" required></p>
+  <p><label for="del-pin">6-digit PIN</label><br>
+  <input id="del-pin" type="password" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" required></p>
+  <p><label><input id="del-sure" type="checkbox" required> I understand that this cannot be undone.</label></p>
+  <p><button id="del-button" type="submit" disabled>Delete my account</button></p>
+  <p id="del-status" role="status" aria-live="polite"></p>
+</form>
+<noscript><p>This form needs JavaScript. You can also use the email option below.</p></noscript>
+
+<h2>By email (no PIN, or forgotten PIN)</h2>
+<p>Email <a href="mailto:maithihue2@gmail.com?subject=Mage%20Five%20delete&amp;body=Nickname%20and%20number%3A%0APlayer%20code%20(if%20you%20have%20it)%3A%0ARank%20and%20when%20you%20last%20played%3A%0A">maithihue2@gmail.com</a> with the subject "Mage Five delete" and include:</p>
+<ul>
+<li>Your nickname and number</li>
+<li>Your player code, if you have it (shown in the game)</li>
+<li>If you do not have the code: your rank and roughly when you last played</li>
+</ul>
+<p><strong>Never send your PIN.</strong> We may ask a few questions to make sure the account is yours. We delete it within 30 days and reply to confirm.</p>
+
+<h2>What is deleted</h2>
+<p>Your player code, nickname and number, recovery PIN record, game progress saved on our server (coins, rare items, rank, spells and items), duel record, merchant purchase records, block list and reports. This cannot be undone. Game data on your device stays until you clear the game's storage or uninstall it.</p>
+
+<h2>What may remain for a while</h2>
+<p>Copies in our host's automatic backups can remain for up to 30 days. A record used to stop PIN guessing (a one-way code made from your network address and the date, not the address itself) is kept for a few days. Data collected by Google for ads is handled by Google under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>; you can reset or delete your advertising ID in your Android settings.</p>
+
+<p>See also our <a href="privacy-policy">Privacy Policy</a>.</p>
+
+<script>
+(function () {
+  var API = 'https://spellhearth-arena.hdapps.workers.dev/v1/delete-account';
+  var form = document.getElementById('delete-form');
+  var button = document.getElementById('del-button');
+  var status = document.getElementById('del-status');
+  var failed = 'Something went wrong. Please try again later, or use the email option below.';
+
+  function value(id) { return document.getElementById(id).value; }
+
+  function message(ok, data) {
+    if (ok && data.deleted) return 'Your account and its data have been deleted.';
+    if (data.error === 'recover_failed') return 'The nickname, number or PIN is not correct.';
+    if (data.error === 'too_many') {
+      var minutes = Math.max(1, Math.ceil((data.retry_at - data.server_time) / 60000)) || 60;
+      return 'Too many attempts. Please try again in ' + minutes + ' minutes.';
+    }
+    if (data.error === 'bad_request') return 'Check your nickname, number and 6-digit PIN.';
+    return failed;
+  }
+
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    button.disabled = true;
+    status.textContent = 'Deleting...';
+    fetch(API, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({
+        name: value('del-name').trim(),
+        n: Number(value('del-n')),
+        pin: value('del-pin')
+      })
+    }).then(function (response) {
+      return response.json().then(function (data) {
+        status.textContent = message(response.ok, data);
+        if (response.ok) form.reset();
+      });
+    }).catch(function () {
+      status.textContent = failed;
+    }).then(function () {
+      button.disabled = false;
+    });
+  });
+  button.disabled = false;
+})();
+</script>
+</body>
+</html>
