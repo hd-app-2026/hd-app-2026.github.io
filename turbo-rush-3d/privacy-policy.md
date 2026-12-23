@@ -8,18 +8,18 @@ permalink: /turbo-rush-3d/privacy-policy
 
 **Turbo Rush 3D** (the "App", package `com.noen.maihue.hdapp.racecar`)
 Developer: H&D Apps ("we", "us")
-Effective date: December 18, 2026 (applies to version 1.3.2 and later)
+Effective date: December 23, 2026 (applies to version 1.3.2 and later)
 Contact: maithihue2@gmail.com
 
-> **Version note.** This policy describes how Turbo Rush 3D works from version 1.3.2. Earlier versions showed ads under Google's standard ad settings; they are being replaced by 1.3.2.
+> **Version note.** This policy describes how Turbo Rush 3D works from version 1.3.2. Earlier versions showed ads under Google's standard ad settings; they are being replaced by newer versions.
 
 This Privacy Policy explains what information the App uses, who receives it, and the choices you and your family have. Turbo Rush 3D is a single-player racing game for a general audience, including children. We do not run any servers for it, we do not ask you to create an account, and we do not ask for your age. **We treat every player as a child for advertising and privacy purposes.**
 
 ## 1. Information we collect ourselves
 
-None. We do not collect names, email addresses, ages or birth dates, location, contacts, photos, or any other personal information. The App has no accounts, no chat or social features, no user-generated content, and no in-app purchases.
+None. We do not collect names, email addresses, ages or birth dates, location, contacts, photos, or any other personal information. The App has no accounts, no chat or social features, no content shared between players, and no in-app purchases.
 
-The App saves your progress (coins, levels, cars, and settings, including music, sound and vibration) **only on your device**. This data is never sent to us. It is removed when you uninstall the App or clear its storage in your Android settings.
+The App saves your progress (coins, levels, cars, car wash status, your in-game license plate text, and settings, including music, sound and vibration) **on your device**. This data is never sent to us. Your license plate text is not sent by the App to anyone, and other players cannot see it. Saved data is removed when you uninstall the App or clear its storage in your Android settings. If Android backup is turned on for your device, your saved game may be included in the backup in your own Google account, which we cannot access.
 
 ## 2. Advertising and information collected by third parties
 
@@ -71,7 +71,7 @@ Turbo Rush 3D is made for a general audience that includes children. **We do not
 
 - all ads use Google's child-directed treatment, are never personalized, and use no Advertising ID (see section 2);
 - the App has no accounts, no chat, no way to share personal details, and no real-money purchases;
-- game progress and settings stay on the device.
+- game progress and settings are not sent to us or to other players.
 
 We designed the App to follow the Google Play Families Policy. We do not take part in Google's optional "Designed for Families" program.
 
