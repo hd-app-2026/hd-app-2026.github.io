@@ -1,17 +1,17 @@
 ---
 layout: default
-title: Privacy Policy - Barrel Horde
+title: Privacy Policy - Zombie Shooter: Barrel Horde
 permalink: /barrel-horde/privacy-policy
 ---
 
 # Privacy Policy
 
-**Barrel Horde: Zombie Shooter** (the "App", package `com.noen.maihue.zombiewar`), formerly published as **Zombie War**
+**Zombie Shooter: Barrel Horde** (the "App", package `com.noen.maihue.zombiewar`), formerly published as **Zombie War**
 Developer: H&D Apps ("we", "us")
-Effective date: December 22, 2026 (applies to version 2.0.0 and later)
+Effective date: December 24, 2026 (applies to version 2.0.0 and later)
 Contact: maithihue2@gmail.com
 
-This Privacy Policy explains what information is processed when you use the App, who receives it, and the choices you have. Barrel Horde is a single-player zombie shooting game intended for players aged 13 and older. We do not run any game servers, we do not ask you to create an account, and there are no in-app purchases.
+This Privacy Policy explains what information is processed when you use the App, who receives it, and the choices you have. The App is a single-player zombie shooting game intended for players aged 13 and older. We do not run any game servers, we do not ask you to create an account, and there are no in-app purchases.
 
 **Earlier versions.** Versions 1.x, released as Zombie War, contained no advertising and did not request Internet access. Starting with version 2.0.0, the App shows ads, and this policy describes that.
 
@@ -19,7 +19,7 @@ This Privacy Policy explains what information is processed when you use the App,
 
 The App does not ask for your name, email address, age, contacts, photos or precise location, and it has no chat, social features or leaderboards. It does not include our own analytics.
 
-The App saves your game data (such as progress, coins, upgrades, unlocked weapons, best results and settings) in its storage **on your device**. We never receive it. It is removed when you uninstall the App or clear its storage in your Android settings.
+The App saves your game data (such as progress, coins, upgrades, unlocked weapons and settings) in its storage **on your device**. We never receive it. It is removed when you uninstall the App or clear its storage in your Android settings.
 
 If you email us, we receive your email address and whatever you write, and use them only to answer you.
 
@@ -28,7 +28,7 @@ If you email us, we receive your email address and whatever you write, and use t
 The App is free and shows ads through **Google AdMob**, a service of Google LLC (Google Mobile Ads SDK):
 
 - full-screen ads between some game runs;
-- optional rewarded video ads that you choose to watch for an in-game reward, for example a second chance after a defeat or extra coins. The reward is shown before you choose.
+- optional rewarded video ads that you choose to watch for an in-game reward: a second chance after a defeat, replaying the level you lost, extra coins or a boost for your next level. The reward is shown before you choose.
 
 There are no banner ads and no ads during gameplay.
 
@@ -45,12 +45,12 @@ This information is used for **advertising, analytics and fraud prevention**. It
 
 - **Non-personalized ads for everyone.** The App requests non-personalized ads for every player. Ads are not chosen based on your past activity or interests. They may still be based on context, such as the App you are using and your general location.
 - **No Advertising ID.** The App does not request the Advertising ID permission and does not use the Android Advertising ID.
-- **Ad content rating.** Ad requests are limited to content Google rates as suitable for teens (T) or a more general audience.
+- **Ad content rating.** Ad requests are limited to content Google rates as suitable with parental guidance (PG) or for a general audience.
 - **Restricted data processing.** The App turns on Google's restricted data processing setting, which limits how Google may use data, including for users in US states with privacy laws.
 
 ## 4. Your choices and rights
 
-- **Consent (European Economic Area, United Kingdom, Switzerland).** In these regions the App shows Google's consent message, and ads are requested only after that step is handled. You can change your choice at any time with **Privacy options** in the App's Settings (shown where required).
+- **Consent (European Economic Area, United Kingdom, Switzerland).** In these regions the App shows Google's consent message, and ads are requested only after that step is handled. You can change your choice at any time: open the pause menu, tap **About**, then **Privacy options** (shown where required).
 - **US state privacy laws.** We do not sell your personal information for money, and the App does not request targeted advertising based on your activity across other apps or websites. Depending on your state, you may have rights to know, access, correct or delete personal information, and to opt out of certain uses.
 - **Your rights elsewhere.** Depending on where you live, you may have the right to access, correct, delete or move your personal data, to object to or restrict processing, to withdraw consent, and to complain to your data protection authority.
 - **How to use them.** Uninstall the App or clear its storage to delete game data on your device. For information held by Google, visit [myaccount.google.com](https://myaccount.google.com) or contact Google. You can also write to us at maithihue2@gmail.com.
@@ -62,13 +62,14 @@ Where the consent message is shown, we rely on your **consent** for the choices 
 ## 6. Permissions
 
 - **Internet and network state:** to load ads and the consent message.
+- **Vibration:** for short haptic feedback in the game. You can turn it off in the pause menu.
 - **Permissions added by the Google Mobile Ads SDK:** used to deliver and measure ads and keep the SDK working.
 
 The App does not ask for access to your precise location, camera, microphone, contacts, photos or files.
 
 ## 7. Links that leave the game
 
-The **Privacy policy** button in Settings opens this page in your web browser. Ads may contain links to other websites or app stores, which have their own privacy practices.
+The **Privacy policy** button on the About screen opens this page in your web browser. Ads may contain links to other websites or app stores, which have their own privacy practices.
 
 ## 8. Children
 
