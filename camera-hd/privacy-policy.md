@@ -8,7 +8,7 @@ permalink: /camera-hd/privacy-policy
 
 **Camera HD** (the "App")
 Developer: H&D Apps ("we", "us")
-Effective date: December 18, 2026
+Effective date: December 26, 2026
 Contact: maithihue2@gmail.com
 
 This Privacy Policy explains what information the App uses, who receives it, and the choices you have. Camera HD is a camera, document scanner, photo editor and video editor. We do not ask you to create an account, and we do not run any servers that receive your photos, videos, scans, recordings, or personal information. Your photos and videos are processed on your device. The App shows ads through Google AdMob, and it can download free music from a library hosted on our website; both are described below. We do not sell your data.
@@ -34,7 +34,7 @@ The photos, videos, scans and voice recordings you make, the projects you edit, 
 
 ## 3. Photo and video editing
 
-Cropping, text, drawing, beauty adjustments, filters, effects, music, voice-over and video export all run on your device. The App reads only the files you choose, never overwrites your originals, and saves the result as a new file in `DCIM/CameraHD`. Temporary working files are kept in the App's private storage and deleted when the export finishes, is cancelled, or fails, and on later launches. We do not use face recognition. The App does not upload your media anywhere.
+Cropping, text, drawing, beauty adjustments, filters, effects, music, voice-over and video export all run on your device. The App reads only the files you choose, never overwrites your originals, and saves the result as a new file in `DCIM/CameraHD`. Temporary working files are kept in the App's private storage and deleted when the export finishes, is cancelled, or fails, and on later launches. The Slim face and Big eyes tools use Google's **ML Kit Face Detection**, which runs inside Google Play services on your phone, to find the outline of faces in the photo you are editing. It does not identify who a person is (no face recognition), the face data is used only for that edit and is not stored, and your photo is not sent to Google or to us. ML Kit may send the same kind of technical metrics described in section 6. The App does not upload your media anywhere.
 
 If you share a finished photo or video, you choose the app that receives it; what that app does is governed by its own policy, not ours.
 
